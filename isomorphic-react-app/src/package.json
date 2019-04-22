@@ -5,7 +5,7 @@
     "createfirebaseconf": "firebase setup:web --json > ../functions/firebase-config.json",
     "buildClient": "./node_modules/.bin/webpack --config ./webpack.client.config.js",
     "buildServer": "./node_modules/.bin/webpack --config ./webpack.server.config.js",
-    "build": "npm run createfirebaseconf && npm run buildClient && npm run buildServer"
+    "build": "node init && npm run createfirebaseconf && npm run buildClient && npm run buildServer"
   },
   "dependencies": {
     "firebase": "5.9.1",

@@ -7,7 +7,7 @@
     "react-dom": "^15.6.1"
   },
   "scripts": {
-    "dev": "next",
-    "build": "next build"
+    "dev": "node init && next",
+    "build": "node init && next build"
   }
 }
